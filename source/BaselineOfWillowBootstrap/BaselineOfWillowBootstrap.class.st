@@ -35,7 +35,7 @@ BaselineOfWillowBootstrap >> projectClass [
 BaselineOfWillowBootstrap >> setUpDependencies: spec [
 
   spec
-    baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v16' ];
+    baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v17' ];
     project: 'Willow-Deployment' copyFrom: 'Willow' with: [ spec loads: 'Deployment' ];
     project: 'Willow-SUnit' copyFrom: 'Willow' with: [ spec loads: 'Dependent-SUnit-Extensions' ];
     project: 'Willow-Core-Tests' copyFrom: 'Willow' with: [ spec loads: 'Tests' ];
